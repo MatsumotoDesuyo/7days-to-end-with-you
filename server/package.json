@@ -11,7 +11,7 @@
     "build": "npm run clean && tsc && cpx -C ejdict.sqlite3 ./dist && cpx -C \"dict/*.sqlite3\" ./dist/dict"
   },
   "dependencies": {
-    "@sentry/node": "^10.78.0",
+    "@sentry/node": "^10.78.2",
     "express": "^5.3.0",
     "log4js": "^6.9.1",
     "shared": "*"
@@ -19,18 +19,18 @@
   "devDependencies": {
     "@eslint/js": "^9.39.5",
     "cpx2": "^9.1.1",
-    "rimraf": "^6.1.4",
+    "rimraf": "^6.1.6",
     "@types/express": "^5.0.6",
     "@types/node": "^22.20.8",
     "@vitest/coverage-v8": "^4.1.12",
     "eslint": "^9.39.5",
     "eslint-config-prettier": "^10.2.0",
-    "globals": "^17.15.0",
-    "prettier": "^3.10.2",
+    "globals": "^17.15.1",
+    "prettier": "^3.10.3",
     "ts-node": "^10.9.2",
     "ts-node-dev": "^2.0.0",
     "typescript": "^5.9.3",
-    "typescript-eslint": "^8.75.0",
+    "typescript-eslint": "^8.77.0",
     "vitest": "^4.1.12"
   }
 }
